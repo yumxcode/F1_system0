@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "484988f7-cca5-423b-8e83-0cd21704f640",
+  "nextSeq": 4,
+  "entries": [
+    {
+      "id": "b1",
+      "kind": "fact",
+      "text": "ucloud 已有 F1 29DOF 参考流、验收片段及现成 venv。短测验证 F1 goal(730) 的 f+11 差分依赖；本次不以 G1 代替已有 F1 接口。",
+      "status": "current",
+      "evidence": [
+        "workspace/party_mimic_F/docs/reference_stream_interface.md",
+        "ucloud read-only RefStream smoke"
+      ],
+      "goalRevision": 1,
+      "createdAt": 1797494750106,
+      "updatedAt": 1797494750106
+    },
+    {
+      "id": "b2",
+      "kind": "fact",
+      "text": "Skydive 是 OpenAI 桌面交互；CraftNet ~100 Hz S0 是触觉细操作；未找到公开的一手联合系统证据。F1 本地参考流是 730-D，不照搬上游 sparse5。",
+      "status": "current",
+      "evidence": [
+        ".meta-agent/research/subtask-9aeb77cd/report.md"
+      ],
+      "goalRevision": 1,
+      "createdAt": 1797494750106,
+      "updatedAt": 1797494750106
+    },
+    {
+      "id": "b3",
+      "kind": "question",
+      "text": "量产 F1 需现场确认现用 ONNX 与参考流兼容、控制总线频率、S0 部署算力、D435i 外参/FOV、腕力和触觉动态范围、手上读数与可用制动模式。",
+      "status": "open",
+      "goalRevision": 1,
+      "createdAt": 1797494750106,
+      "updatedAt": 1797494750106
+    }
+  ]
+}

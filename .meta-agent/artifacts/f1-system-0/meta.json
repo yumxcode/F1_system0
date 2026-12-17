@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "f1-system-0",
+  "title": "F1 System 0 方案",
+  "kind": "html",
+  "createdAt": "2026-12-17T08:10:30.339Z",
+  "updatedAt": "2026-12-17T08:11:13.482Z",
+  "latestVersion": 2,
+  "versions": [
+    {
+      "version": 1,
+      "createdAt": "2026-12-17T08:10:30.339Z",
+      "bytes": 34931,
+      "sessionId": "484988f7-cca5-423b-8e83-0cd21704f640",
+      "sourcePath": "system0.html"
+    },
+    {
+      "version": 2,
+      "createdAt": "2026-12-17T08:11:13.482Z",
+      "bytes": 36751,
+      "sessionId": "484988f7-cca5-423b-8e83-0cd21704f640",
+      "sourcePath": "system0.html",
+      "note": "加入取物与放置双工位俯视图，区分止步点、D435i 可见区和携物走廊。"
+    }
+  ]
+}

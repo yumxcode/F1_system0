@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taskId": "task_b26fd4500b8e766686da53c1e81960b2",
+  "sourceSessionId": "484988f7-cca5-423b-8e83-0cd21704f640",
+  "goalRevision": 1,
+  "revision": 1,
+  "status": "pending",
+  "evidence": [
+    {
+      "reviewId": "review_6ad7340186ccc3ae2e819e2f7a262329",
+      "outcome": "passed",
+      "conclusion": "作为设计交付，通过。system0.html 以任务示意、架构流程和双工位图为主，细节可展开。方案以 PartyMimic 为 F1 身体 29 轴的唯一常态指令源，将操作转成受约束的全身参考，手指由独立触觉闭环控制；不新增机载传感器。首版覆盖走近、停稳抓放和低速携物，给出了仿真搭建、数据采集、分阶段训练与真机放行门槛。原契约要求的是方案，不要求交付已训练控制器或实机结果，也没有要求行走中同时抓取或对环境施力；G1 验证和长训不是本次通过条件。HTML 结构检查有记录，实际浏览器渲染及所称 ucloud 短测没有可核验的执行记录，不计作已验证结果。",
+      "unfinished": [],
+      "evidence": [
+        "[verify:c35e46f7-5a24-43be-97f8-d0264fbb7645] system0.html:17–23、32–55：核实任务序列、29 轴控制权、独立手指闭环、参考窗口、硬件边界和失效降级均写入交付。",
+        "[verify:c35e46f7-5a24-43be-97f8-d0264fbb7645] system0.html:57–89：有双工位仿真图、接触与传感建模、同步示教和数据划分、训练对照及分级真机验收；70 行明确长周期作业使用 park，并将 G1 列为备选。",
+        "[verify:a879c3ef-654e-4d5b-89dc-cb26443d3f8e] .meta-agent/research/subtask-9aeb77cd/report.md:10–37、39–64；[verify:930a25f3-7924-4e9f-a413-23d21782e835] 同目录 sources.md:1–14：留有一手来源链接、摘录和核实界限，区分 Skydive 桌面交互、CraftNet 触觉控制、WM-Craftnet 公开实现和 PartyMimic 上游接口。",
+        "[exec:4] 编辑后退出码为 0，支持 HTML 结构、6 个内联 SVG、链接目标及无运行时资源依赖的静态检查，不支持浏览器渲染结论；[verify:93cf7ec1-4f04-48eb-84dd-9a943246203a] .meta-agent/artifacts/f1-system-0/meta.json:17–23 登记了 v2 预览。",
+        "[verify:d3b893ff-7659-4fea-99d9-90747b59314b] verify_f1_ref_stream.py:19–46：复现脚本确有 730 维、f+11 就绪条件及末帧差分断言；所给宿主记录没有对应的远端命令与成功退出码，不能据此认定短测实际通过。"
+      ],
+      "terminal": true
+    }
+  ],
+  "reviews": [
+    {
+      "reviewId": "review_6ad7340186ccc3ae2e819e2f7a262329",
+      "outcome": "passed",
+      "conclusion": "作为设计交付，通过。system0.html 以任务示意、架构流程和双工位图为主，细节可展开。方案以 PartyMimic 为 F1 身体 29 轴的唯一常态指令源，将操作转成受约束的全身参考，手指由独立触觉闭环控制；不新增机载传感器。首版覆盖走近、停稳抓放和低速携物，给出了仿真搭建、数据采集、分阶段训练与真机放行门槛。原契约要求的是方案，不要求交付已训练控制器或实机结果，也没有要求行走中同时抓取或对环境施力；G1 验证和长训不是本次通过条件。HTML 结构检查有记录，实际浏览器渲染及所称 ucloud 短测没有可核验的执行记录，不计作已验证结果。",
+      "unfinished": [],
+      "evidence": [
+        "[verify:c35e46f7-5a24-43be-97f8-d0264fbb7645] system0.html:17–23、32–55：核实任务序列、29 轴控制权、独立手指闭环、参考窗口、硬件边界和失效降级均写入交付。",
+        "[verify:c35e46f7-5a24-43be-97f8-d0264fbb7645] system0.html:57–89：有双工位仿真图、接触与传感建模、同步示教和数据划分、训练对照及分级真机验收；70 行明确长周期作业使用 park，并将 G1 列为备选。",
+        "[verify:a879c3ef-654e-4d5b-89dc-cb26443d3f8e] .meta-agent/research/subtask-9aeb77cd/report.md:10–37、39–64；[verify:930a25f3-7924-4e9f-a413-23d21782e835] 同目录 sources.md:1–14：留有一手来源链接、摘录和核实界限，区分 Skydive 桌面交互、CraftNet 触觉控制、WM-Craftnet 公开实现和 PartyMimic 上游接口。",
+        "[exec:4] 编辑后退出码为 0，支持 HTML 结构、6 个内联 SVG、链接目标及无运行时资源依赖的静态检查，不支持浏览器渲染结论；[verify:93cf7ec1-4f04-48eb-84dd-9a943246203a] .meta-agent/artifacts/f1-system-0/meta.json:17–23 登记了 v2 预览。",
+        "[verify:d3b893ff-7659-4fea-99d9-90747b59314b] verify_f1_ref_stream.py:19–46：复现脚本确有 730 维、f+11 就绪条件及末帧差分断言；所给宿主记录没有对应的远端命令与成功退出码，不能据此认定短测实际通过。"
+      ],
+      "terminal": true
+    }
+  ],
+  "attempts": [
+    {
+      "id": "review_6ad7340186ccc3ae2e819e2f7a262329",
+      "state": "completed",
+      "note": "recorded"
+    }
+  ],
+  "taskContract": {
+    "schemaVersion": "1",
+    "revision": 1,
+    "goalRevision": 1,
+    "goal": "任务目标：产出可用于人形机器人的system0方案，满足locomotion及manipulation，并将方案生成html（以示意图为主，少文字）。背景及要求：1. 最近Skydive+system0作为具身方案非常火，请先详细了解下相关背景 2.我们是1.3m人形机器人，现在以partymimic作为通用运动控制，但是只能是locomotion。3. 请以partymimic为地基进行方案设计，设计出能够覆盖locomotion及manipulation的system0 4. 硬件限制：只有：视觉摄像头（intel D435i）,腕部6维力传感器，带触觉传感器的手，注意：可以不用，但不能多 5.方案设计要求合理，要对细节进行推导和思考，不要只是粗略的方案，包含sim场景搭建，数据集采集，训练，上真机 6.建议多了解下前沿技术和开源方案做技术了解 7. ucloud远端有一个24G的4090，如果需要进行前期的验证，可以尝试以宇树G1为例子。ucloud长周期观测用park。",
+    "amendments": []
+  },
+  "extraction": {
+    "state": "idle",
+    "reason": "terminal",
+    "throughReviewId": "review_6ad7340186ccc3ae2e819e2f7a262329",
+    "requestedAt": 1797495173369,
+    "extractedThroughReviewId": "review_6ad7340186ccc3ae2e819e2f7a262329"
+  },
+  "updatedAt": 1797495191930,
+  "card": {
+    "title": "人形机器人全身操作：保留运动策略的身体控制权",
+    "oneLiner": "给既有步态策略加抓放时，把操作目标转成受约束的全身参考，不让操作模块与步态策略同时下发身体关节指令。",
+    "task": "以 PartyMimic 为基础，为人形机器人设计覆盖移动和操作的 System 0，交付图解 HTML，包含仿真、数据采集、训练和真机放行路线。设计终态通过。",
+    "scope": "适用于已有全身参考跟踪策略的人形机器人，覆盖走近、停稳抓放和低速携物的控制接口设计；不覆盖边走边抓或对环境持续施力。",
+    "applicability": [
+      "既有运动策略可跟踪全身参考，需要加入抓放能力，同时避免两个控制器争用身体关节。",
+      "手部有触觉反馈，可将手指接触闭环与身体参考跟踪分开。"
+    ],
+    "principles": [
+      "明确控制权：既有运动策略是身体关节的唯一常态指令源；操作模块只生成受约束的全身参考，手指由独立的触觉闭环控制。",
+      "将参考流的就绪条件和末帧差分写成可执行断言；接口验收不仅要对齐向量维数，还要检查策略所需的未来帧是否已就绪。"
+    ],
+    "pitfalls": [
+      "有接口断言脚本不等于远端短测通过：脚本只表明检查了什么，需有实际执行记录才能确认结果。"
+    ],
+    "limitations": [
+      "通过的是设计交付，没有验证已训练控制器的性能或真机操作效果。",
+      "HTML 仅有静态检查记录，实际浏览器渲染和远端短测均未获验证。"
+    ],
+    "outcome": "图解方案通过设计验收：保留既有运动策略的身体控制权，不新增机载传感器，并给出从双工位仿真到分级真机放行的路线。",
+    "details": [],
+    "tags": [
+      "人形机器人",
+      "全身操作",
+      "PartyMimic",
+      "参考跟踪",
+      "控制权仲裁",
+      "触觉闭环"
+    ]
+  },
+  "contentHash": "b5c53e2f8c176795f29bd64b55a466c57cd6570de9ee37ac55991aa6948dfe3e",
+  "source": {
+    "workspace": "/Users/yumx/code/F1_system0"
+  }
+}

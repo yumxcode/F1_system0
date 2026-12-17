@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "8da5a9f1-3652-497e-ab00-0e5640445224",
+  "entries": [
+    {
+      "kind": "decision",
+      "text": "保留已初始化并关联 origin 的本地仓库，不重复尝试推送。",
+      "reason": "HTTPS push 超时退出，独立查询远端 main 也超时，未能确认远端状态。",
+      "source": "self",
+      "id": "jr_69bed5bb",
+      "at": 1797500715890
+    }
+  ]
+}

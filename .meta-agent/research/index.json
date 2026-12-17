@@ -1,0 +1,31 @@
+[
+  {
+    "taskId": "subtask-cefeb2be",
+    "question": "Primary papers/repos for humanoid locomotion + manipulation relevent to a 1.3m robot with RGB-D, wrist F/T and tactile hands, own PartyMimic base.",
+    "status": "success",
+    "conclusion": "Retain PartyMimic for feasible body tracking; train a separate RGB-D/wrench/tactile policy over bounded wrist compliance and local finger feedback, with synchronized on-robot data.",
+    "reportPath": ".meta-agent/research/subtask-cefeb2be/report.md",
+    "sessionId": "484988f7-cca5-423b-8e83-0cd21704f640",
+    "createdAt": 1797494062564
+  },
+  {
+    "taskId": "subtask-6071cceb",
+    "question": "Find primary sources for humanoid Skydive/SkyDive + System 0 (especially Sharpa), and PartyMimic. Identify exact architecture and evidence vs our extrapolations.",
+    "status": "success",
+    "conclusion": "OpenAI Skydive is desktop computer use, and third-party humanoid demos use external robot controllers; the circulating “SkyDive + General S0” repost does not verify a Sharpa integration. Sharpa documents a ~100 Hz tactile fine-manipulation S0, distinct from Figure’s 1 kHz whole-body S0 and from Sha…",
+    "reportPath": ".meta-agent/research/subtask-6071cceb/report.md",
+    "sessionId": "484988f7-cca5-423b-8e83-0cd21704f640",
+    "createdAt": 1797494176726
+  },
+  {
+    "taskId": "subtask-9aeb77cd",
+    "question": "For OpenAI official Skydive (meet-skydive), Sharpa CraftNet announcement (PRNewswire) and official WM-Craftnet project, recover concrete details not just labels: dates, interface and safety boundarie…",
+    "status": "success",
+    "conclusion": "Skydive shipped as a supervised macOS feature; CraftNet is the 10 Hz motion / 100 Hz touch hierarchy; WM-Craftnet released narrower rotation code and weights; PartyMimic’s 51-D goal is not its ONNX input format.",
+    "reportPath": ".meta-agent/research/subtask-9aeb77cd/report.md",
+    "sourcesPath": ".meta-agent/research/subtask-9aeb77cd/sources.md",
+    "papersCovered": 14,
+    "sessionId": "484988f7-cca5-423b-8e83-0cd21704f640",
+    "createdAt": 1797494693480
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "484988f7-cca5-423b-8e83-0cd21704f640",
+  "entries": [
+    {
+      "kind": "decision",
+      "text": "使用已有 F1 而非另搭 G1，做接口短测；不启动长训、不做真机动作。",
+      "reason": "ucloud 已有 F1 资产、外部参考流和运行环境，直接核验与目标更相关；手、腕、D435i 参数和真机现用权重还需实测确认，长训不能代替这些前置条件。",
+      "source": "self",
+      "goalRevision": 1,
+      "id": "jr_af2e5bc9",
+      "at": 1797495103566
+    },
+    {
+      "kind": "artifact",
+      "text": "离线图解 HTML、ucloud F1 接口短测复现脚本和预览版本；HTML 结构/锚点/离线依赖检查通过。",
+      "artifacts": [
+        "system0.html",
+        "verify_f1_ref_stream.py",
+        ".meta-agent/artifacts/f1-system-0/v2.html"
+      ],
+      "goalRevision": 1,
+      "id": "jr_e4bfe84b",
+      "at": 1797495107946
+    }
+  ]
+}
